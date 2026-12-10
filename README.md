@@ -37,9 +37,23 @@ My doctoral thesis studies how foreign travellers built the image of Spain durin
 I also design and build applications for research. They start from problems I meet in my own work with sources, and they are made for researchers, teachers and students who meet the same ones.
 
 > [!NOTE]
-> **Research should be open.** That is why every Nodus app is free and open source, with no accounts, ads or subscriptions. Nodus Research, Nodus Imago, Nodus Link, Nodus Reader and Nodus Presenter are licensed under the [GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html); Nodus Drift uses the MIT licence. Your data stays on your computer.
+> **Research should be open.** That is why every Nodus app is free and open source, with no accounts, ads or subscriptions. Nodus Research, Nodus Imago, Nodus for Zotero, Nodus Link, Nodus Reader and Nodus Presenter are licensed under the [GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html); Nodus Drift uses the MIT licence. Your data stays on your computer.
 
 ### <img src="assets/icon-research.png" alt="" width="28" align="top"> Nodus Research
+
+<a href="https://github.com/jorgepb96/nodus"><img src="assets/banner-research.jpg" alt="Nodus Research" width="100%"></a>
+
+<p align="center">
+  <a href="https://github.com/jorgepb96/nodus/releases/latest"><img alt="Download Nodus Research" src="https://img.shields.io/badge/Download_Nodus_Research-4f46e5?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/jorgepb96/nodus"><img alt="Source code on GitHub" src="https://img.shields.io/badge/Source_code-6d28d9?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://doi.org/10.5281/zenodo.21515531"><img alt="DOI 10.5281/zenodo.21515531" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21515531-0f766e?style=for-the-badge&amp;logo=doi&amp;logoColor=white&amp;labelColor=115e59"></a>
+  <a href="https://github.com/jorgepb96/nodus/releases"><img alt="Total Nodus Research downloads" src="https://nodusresearch.com/data/badges/downloads.svg"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/jorgepb96/nodus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/jorgepb96/nodus?label=release&amp;color=4f46e5"></a>
+  <img alt="macOS, Windows and Linux" src="https://img.shields.io/badge/macOS_%7C_Windows_%7C_Linux-4f46e5">
+  <a href="https://github.com/jorgepb96/nodus/blob/main/LICENSE"><img alt="License: AGPL-3.0-only" src="https://img.shields.io/badge/license-AGPL--3.0--only-6d28d9"></a>
+</p>
 
 **An open-source, local-first research workspace** for macOS, Windows and Linux. It brings sources, notes, data, ideas and learning materials together, and gives each project a *vault* shaped for the work it holds:
 
@@ -49,14 +63,23 @@ I also design and build applications for research. They start from problems I me
 - **Study.** Subjects, readings, class notes and recordings, with question banks, practice tests, flashcards and spaced review.
 - **Teaching.** Courses, timetables, materials, gradebooks, rubrics and exams. Rosters, grades and student answers are never sent to an AI model.
 
-AI can run locally or through the provider you choose. No account is needed.
+AI can run locally or through the provider you choose. No account is needed. Visit the [website](https://nodusresearch.com/) or try the [interactive tour](https://nodusresearch.com/demo/).
 
-**[Website](https://nodusresearch.com/) · [Download](https://github.com/jorgepb96/nodus/releases/latest) · [Interactive tour](https://nodusresearch.com/demo/) · [Source code](https://github.com/jorgepb96/nodus)**
+<details open>
+<summary><b>Cite Nodus Research</b></summary>
+
+```text
+Pérez Burgueño, J., & Nodus contributors. (2026). Nodus [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21515531
+```
+
+<sub>This DOI covers every version. The repository's <b>Cite this repository</b> menu gives APA and BibTeX for a specific release.</sub>
+
+</details>
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-academic-demo.jpg" alt="Academic vault with a knowledge graph of themes" width="260"></a><br><sub>Academic vault: a knowledge graph of themes</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-academic-argument-map.jpg" alt="Argument map with connected claims" width="260"></a><br><sub>Argument map of connected claims</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-academic-demo.jpg" alt="Academic vault: a knowledge graph of themes" width="260"></a><br><sub>Academic vault: a knowledge graph of themes</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-academic-argument-map.jpg" alt="Argument map of connected claims" width="260"></a><br><sub>Argument map of connected claims</sub></td>
     <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-genealogy-demo.jpg" alt="Genealogy vault" width="260"></a><br><sub>Genealogy vault</sub></td>
   </tr>
   <tr>
@@ -67,6 +90,20 @@ AI can run locally or through the provider you choose. No account is needed.
 </table>
 
 ### <img src="assets/icon-imago.png" alt="" width="28" align="top"> Nodus Imago
+
+<a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/banner-imago.jpg" alt="Nodus Imago" width="100%"></a>
+
+<p align="center">
+  <a href="https://github.com/jorgepb96/nodus-imago/releases/latest"><img alt="Download Nodus Imago" src="https://img.shields.io/badge/Download_Nodus_Imago-4f46e5?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/jorgepb96/nodus-imago"><img alt="Source code on GitHub" src="https://img.shields.io/badge/Source_code-6d28d9?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://doi.org/10.5281/zenodo.24290615"><img alt="DOI 10.5281/zenodo.24290615" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24290615-0f766e?style=for-the-badge&amp;logo=doi&amp;logoColor=white&amp;labelColor=115e59"></a>
+  <a href="https://github.com/jorgepb96/nodus-imago/releases"><img alt="Total Nodus Imago downloads" src="https://raw.githubusercontent.com/jorgepb96/nodus-imago/download-stats/badges/downloads.svg"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/jorgepb96/nodus-imago/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/jorgepb96/nodus-imago?label=release&amp;color=4f46e5"></a>
+  <img alt="macOS, Windows and Linux" src="https://img.shields.io/badge/macOS_%7C_Windows_%7C_Linux-4f46e5">
+  <a href="https://github.com/jorgepb96/nodus-imago/blob/main/LICENSE"><img alt="License: AGPL-3.0-only" src="https://img.shields.io/badge/license-AGPL--3.0--only-6d28d9"></a>
+</p>
 
 **The app closest to my own research.** Nodus Imago is an open-source desktop app for working with photographs, engravings and other visual sources. It is made for historians, art historians, archivists and anyone who looks after a visual collection.
 
@@ -79,24 +116,75 @@ AI can run locally or through the provider you choose. No account is needed.
 - **Map, timeline and network.** Place images on a map with the direction the camera faced, order them by period and see which places, people and subjects appear together.
 - **Link and cite.** Connect records to Wikidata, Getty and Iconclass, and copy citations in Chicago, ISO 690 or APA.
 
-Local AI or the provider you choose, on macOS, Windows and Linux.
+Local AI or the provider you choose, on macOS, Windows and Linux. No account is needed.
 
-**[Download](https://github.com/jorgepb96/nodus-imago/releases/latest) · [Source code](https://github.com/jorgepb96/nodus-imago)**
+<details open>
+<summary><b>Cite Nodus Imago</b></summary>
+
+```text
+Pérez Burgueño, J. (2026). Nodus Imago [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24290615
+```
+
+<sub>This DOI covers every version. The repository's <b>Cite this repository</b> menu gives APA and BibTeX for a specific release.</sub>
+
+</details>
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-gallery.jpg" alt="Gallery of nineteenth-century photographs" width="260"></a><br><sub>Catalogue gallery</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-detail-search.jpg" alt="Detail search across photographs" width="260"></a><br><sub>Search for a detail in other photographs</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-visual-map.jpg" alt="Visual map of the collection" width="260"></a><br><sub>Visual map of the collection by likeness</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-gallery.jpg" alt="Catalogue gallery" width="260"></a><br><sub>Catalogue gallery</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-detail-search.jpg" alt="Search for a detail in other photographs" width="260"></a><br><sub>Search for a detail in other photographs</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-visual-map.jpg" alt="Visual map of the collection by likeness" width="260"></a><br><sub>Visual map of the collection by likeness</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-compare-overlay.jpg" alt="Comparison overlay of two prints" width="260"></a><br><sub>Two prints of the same view, overlaid</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-then-and-now.jpg" alt="Historical photograph next to present-day photographs" width="260"></a><br><sub>Then and now</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-compare-overlay.jpg" alt="Two prints of the same view, overlaid" width="260"></a><br><sub>Two prints of the same view, overlaid</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-then-and-now.jpg" alt="Then and now" width="260"></a><br><sub>Then and now</sub></td>
     <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/imago-network.jpg" alt="Network of places and subjects" width="260"></a><br><sub>Network of places and subjects</sub></td>
   </tr>
 </table>
 
 <sub>Screenshots show photographs by Jean Laurent and his studio from public collections. See the [image credits](https://github.com/jorgepb96/nodus-imago/blob/main/docs/screenshots/README.md).</sub>
+
+### <img src="assets/icon-zotero.png" alt="" width="28" align="top"> Nodus for Zotero
+
+<a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/banner-zotero.jpg" alt="Nodus for Zotero" width="100%"></a>
+
+<p align="center">
+  <a href="https://github.com/jorgepb96/nodus-for-zotero/releases/latest/download/nodus-zotero.xpi"><img alt="Download Nodus for Zotero" src="https://img.shields.io/badge/Download_Nodus_for_Zotero-4f46e5?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/jorgepb96/nodus-for-zotero"><img alt="Source code on GitHub" src="https://img.shields.io/badge/Source_code-6d28d9?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/jorgepb96/nodus-for-zotero/releases"><img alt="Total Nodus for Zotero downloads" src="https://raw.githubusercontent.com/jorgepb96/nodus-for-zotero/download-stats/badges/downloads.svg"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/jorgepb96/nodus-for-zotero/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/jorgepb96/nodus-for-zotero?label=release&amp;color=4f46e5"></a>
+  <img alt="Zotero 9, 10 and 11" src="https://img.shields.io/badge/Zotero-9_%7C_10_%7C_11-4f46e5">
+  <a href="https://github.com/jorgepb96/nodus-for-zotero/blob/main/LICENSE"><img alt="License: AGPL-3.0-only" src="https://img.shields.io/badge/license-AGPL--3.0--only-6d28d9"></a>
+</p>
+
+**A full research desk inside Zotero.** Nodus for Zotero is a free, open-source plugin for Zotero 9, 10 and 11. It works on its own with your API key or a local model, and it can also link to Nodus Research to share its models, voices and library.
+
+- **Chat with citations.** Ask about the open document, a collection or the whole library. Every claim links to the passage it comes from, and an evidence check shows how well each answer is backed.
+- **Smart Citations.** Every reference in the PDF or EPUB reader gets a mark that shows whether the work is in your library, with or without its file.
+- **Read and annotate.** Auto-highlight in your own colours, Reading Notes, the Annotation Center and a Smart Outline for each document.
+- **Listen offline.** Papers, books and answers read aloud with voices that run on your computer, with a pronunciation dictionary and podcasts.
+- **Translate.** Whole PDFs and EPUBs, or only some pages, keeping the layout, alone, side by side or interleaved with the original.
+- **Make scans searchable.** Local OCR with Tesseract or RapidOCR through OCRmyPDF, attached next to the original.
+- **Write and organise.** A notepad, an infinite Research Canvas, reading queues, a dictionary of concepts with flashcards and study questions.
+
+Your library stays in Zotero. Document text goes only to the AI provider you pick, and with a local model nothing leaves your computer.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/zotero-chat.jpg" alt="Reader, highlights and Chat" width="260"></a><br><sub>Reader, highlights and Chat</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/zotero-evidence.jpg" alt="Evidence check" width="260"></a><br><sub>Evidence check</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/zotero-citations.jpg" alt="Smart Citations" width="260"></a><br><sub>Smart Citations</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/zotero-listen.jpg" alt="Listen offline" width="260"></a><br><sub>Listen offline</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/zotero-canvas.jpg" alt="Research Canvas" width="260"></a><br><sub>Research Canvas</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/zotero-translation.jpg" alt="Translation Center" width="260"></a><br><sub>Translation Center</sub></td>
+  </tr>
+</table>
+
+<sub>Screenshots use a synthetic article and made-up references.</sub>
 
 ### Mobile companions
 
