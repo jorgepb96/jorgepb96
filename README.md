@@ -37,7 +37,7 @@ My doctoral thesis studies how foreign travellers built the image of Spain durin
 I also design and build applications for research. They start from problems I meet in my own work with sources, and they are made for researchers, teachers and students who meet the same ones.
 
 > [!NOTE]
-> **Research should be open.** That is why every Nodus app is free and open source, with no accounts, ads or subscriptions. Nodus Research, Nodus Imago, Nodus for Zotero, Nodus Link, Nodus Reader and Nodus Presenter are licensed under the [GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html); Nodus Drift uses the MIT licence. Your data stays on your computer.
+> **Research should be open.** That is why every Nodus app is free and open source, with no accounts, ads or subscriptions. Nodus Research, Nodus Imago and Nodus for Zotero are licensed under the [GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Your data stays on your computer.
 
 ### <img src="assets/icon-research.png" alt="" width="28" align="top"> Nodus Research
 
@@ -185,21 +185,6 @@ Your library stays in Zotero. Document text goes only to the AI provider you pic
 </table>
 
 <sub>Screenshots use a synthetic article and made-up references.</sub>
-
-### Mobile companions
-
-The Nodus ecosystem continues on iPhone and iPad.
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/jorgepb96/nodus-mobile"><img src="assets/banner-link.jpg" alt="Nodus Link" width="400"></a><br><b><a href="https://github.com/jorgepb96/nodus-mobile">Nodus Link</a></b> · <sub>iPhone · iPad</sub><br>Your Nodus Research on the go: Deep Research reports, ideas and notes, the dictionary and podcasts, over a private connection to your desktop.<br><sub><a href="https://github.com/jorgepb96/nodus-mobile">Repository</a></sub></td>
-    <td width="50%" valign="top"><a href="https://github.com/jorgepb96/nodus-reader"><img src="assets/banner-reader.jpg" alt="Nodus Reader" width="400"></a><br><b><a href="https://github.com/jorgepb96/nodus-reader">Nodus Reader</a></b> · <sub>iPhone · iPad · Mac soon</sub><br>Read EPUB and PDF with highlights and notes, and listen to your library with AI voices that run on your device.<br><sub><a href="https://testflight.apple.com/join/SjCk8AZ1">TestFlight beta</a></sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/jorgepb96/nodus-presenter"><img src="assets/banner-presenter.jpg" alt="Nodus Presenter" width="400"></a><br><b><a href="https://github.com/jorgepb96/nodus-presenter">Nodus Presenter</a></b> · <sub>iPhone · iPad</sub><br>Run Nodus Research presentations from your phone: slides, speaker notes, laser, spotlight and zoom.<br><sub><a href="https://apps.apple.com/us/app/nodus-presenter/id6818107823">App Store</a></sub></td>
-    <td width="50%" valign="top"><a href="https://github.com/jorgepb96/nodus-drift"><img src="assets/banner-drift.jpg" alt="Nodus Drift" width="400"></a><br><b><a href="https://github.com/jorgepb96/nodus-drift">Nodus Drift</a></b> · <sub>iPhone · iPad</sub><br>Ambient sounds for focus, rest and sleep: 89 sounds, mixes of up to six, fully offline.<br><sub><a href="https://testflight.apple.com/join/kAXnsjJS">TestFlight beta</a></sub></td>
-  </tr>
-</table>
 
 ---
 
