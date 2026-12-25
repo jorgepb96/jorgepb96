@@ -32,6 +32,31 @@ En mi tesis doctoral analizo cómo los viajeros extranjeros construyeron la imag
 - **Relatos de viaje y turismo en el franquismo.** Textos, fotografías y materiales efímeros como fuentes para la historia contemporánea.
 - **Humanidades digitales e inteligencia artificial.** Métodos cuantitativos y herramientas digitales para el estudio de fuentes históricas.
 
+## Mis aplicaciones
+
+Pulsa un icono para abrir el repositorio de la aplicación en GitHub.
+
+### Investigación
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="282"><a href="https://github.com/jorgepb96/nodus-research"><img src="assets/icon-research.png" alt="Nodus Research" width="96"></a><br><a href="https://github.com/jorgepb96/nodus-research"><b>Nodus Research</b></a><br><sub>Conecta fuentes, notas, evidencias e ideas</sub><br><sub><i>macOS · Windows · Linux</i></sub></td>
+    <td align="center" valign="top" width="282"><a href="https://github.com/jorgepb96/nodus-imago"><img src="assets/icon-imago.png" alt="Nodus Imago" width="96"></a><br><a href="https://github.com/jorgepb96/nodus-imago"><b>Nodus Imago</b></a><br><sub>Cataloga, busca y compara imágenes históricas</sub><br><sub><i>macOS · Windows · Linux</i></sub></td>
+    <td align="center" valign="top" width="282"><a href="https://github.com/jorgepb96/nodus-for-zotero"><img src="assets/icon-zotero.png" alt="Nodus for Zotero" width="96"></a><br><a href="https://github.com/jorgepb96/nodus-for-zotero"><b>Nodus for Zotero</b></a><br><sub>Lee, anota y conversa con tu biblioteca de Zotero</sub><br><sub><i>Complemento de Zotero</i></sub></td>
+  </tr>
+</table>
+
+### Otras aplicaciones
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="211"><a href="https://github.com/jorgepb96/nodus-harmonia"><img src="assets/icon-harmonia.png" alt="Nodus Harmonia" width="72"></a><br><a href="https://github.com/jorgepb96/nodus-harmonia"><b>Nodus Harmonia</b></a><br><sub>Aprende piano desde cero</sub><br><sub><i>macOS · Windows · Linux</i></sub></td>
+    <td align="center" valign="top" width="211"><a href="https://github.com/jorgepb96/nodus-reader"><img src="assets/icon-reader.png" alt="Nodus Reader" width="72"></a><br><a href="https://github.com/jorgepb96/nodus-reader"><b>Nodus Reader</b></a><br><sub>Lee y escucha libros en EPUB y PDF</sub><br><sub><i>iPhone · iPad</i></sub></td>
+    <td align="center" valign="top" width="211"><a href="https://github.com/jorgepb96/nodus-drift"><img src="assets/icon-drift.png" alt="Nodus Drift" width="72"></a><br><a href="https://github.com/jorgepb96/nodus-drift"><b>Nodus Drift</b></a><br><sub>Sonidos ambientales para concentrarse y dormir</sub><br><sub><i>iPhone · iPad</i></sub></td>
+    <td align="center" valign="top" width="211"><a href="https://github.com/jorgepb96/nodus-presenter"><img src="assets/icon-presenter.png" alt="Nodus Presenter" width="72"></a><br><a href="https://github.com/jorgepb96/nodus-presenter"><b>Nodus Presenter</b></a><br><sub>Controla las presentaciones de Nodus Research</sub><br><sub><i>iPhone · iPad</i></sub></td>
+  </tr>
+</table>
+
 ## Software para la investigación
 
 También diseño y desarrollo aplicaciones pensadas para la investigación. Nacen de problemas que encuentro en mi propio trabajo con fuentes y están hechas para investigadores, docentes y estudiantes que se encuentran con los mismos.
@@ -41,18 +66,18 @@ También diseño y desarrollo aplicaciones pensadas para la investigación. Nace
 
 ### <img src="assets/icon-research.png" alt="" width="28" align="top"> Nodus Research
 
-<a href="https://github.com/jorgepb96/nodus"><img src="assets/banner-research.jpg" alt="Nodus Research" width="100%"></a>
+<a href="https://github.com/jorgepb96/nodus-research"><img src="assets/banner-research.jpg" alt="Nodus Research" width="100%"></a>
 
 <p align="center">
-  <a href="https://github.com/jorgepb96/nodus/releases/latest"><img alt="Descargar Nodus Research" src="https://img.shields.io/badge/Descargar_Nodus_Research-4f46e5?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://github.com/jorgepb96/nodus"><img alt="Código fuente en GitHub" src="https://img.shields.io/badge/C%C3%B3digo_fuente-6d28d9?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/jorgepb96/nodus-research/releases/latest"><img alt="Descargar Nodus Research" src="https://img.shields.io/badge/Descargar_Nodus_Research-4f46e5?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/jorgepb96/nodus-research"><img alt="Código fuente en GitHub" src="https://img.shields.io/badge/C%C3%B3digo_fuente-6d28d9?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://doi.org/10.5281/zenodo.21515531"><img alt="DOI 10.5281/zenodo.21515531" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21515531-0f766e?style=for-the-badge&amp;logo=doi&amp;logoColor=white&amp;labelColor=115e59"></a>
-  <a href="https://github.com/jorgepb96/nodus/releases"><img alt="Descargas totales de Nodus Research" src="https://nodusresearch.com/data/badges/downloads.svg"></a>
+  <a href="https://github.com/jorgepb96/nodus-research/releases"><img alt="Descargas totales de Nodus Research" src="https://nodusresearch.com/data/badges/downloads.svg"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/jorgepb96/nodus/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/jorgepb96/nodus?label=release&amp;color=4f46e5"></a>
+  <a href="https://github.com/jorgepb96/nodus-research/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/jorgepb96/nodus-research?label=release&amp;color=4f46e5"></a>
   <img alt="macOS, Windows and Linux" src="https://img.shields.io/badge/macOS_%7C_Windows_%7C_Linux-4f46e5">
-  <a href="https://github.com/jorgepb96/nodus/blob/main/LICENSE"><img alt="Licencia: AGPL-3.0-only" src="https://img.shields.io/badge/license-AGPL--3.0--only-6d28d9"></a>
+  <a href="https://github.com/jorgepb96/nodus-research/blob/main/LICENSE"><img alt="Licencia: AGPL-3.0-only" src="https://img.shields.io/badge/license-AGPL--3.0--only-6d28d9"></a>
 </p>
 
 **Un espacio de trabajo de investigación de código abierto y local** para macOS, Windows y Linux. Reúne fuentes, notas, datos, ideas y materiales de aprendizaje, y da a cada proyecto un *vault* adaptado al trabajo que contiene:
@@ -78,14 +103,14 @@ Pérez Burgueño, J., & Nodus contributors. (2026). Nodus [Software]. Zenodo. ht
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-academic-demo.jpg" alt="Vault académico: grafo de temas" width="260"></a><br><sub>Vault académico: grafo de temas</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-academic-argument-map.jpg" alt="Mapa argumental" width="260"></a><br><sub>Mapa argumental</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-genealogy-demo.jpg" alt="Vault de genealogía" width="260"></a><br><sub>Vault de genealogía</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-research"><img src="assets/research-academic-demo.jpg" alt="Vault académico: grafo de temas" width="260"></a><br><sub>Vault académico: grafo de temas</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-research"><img src="assets/research-academic-argument-map.jpg" alt="Mapa argumental" width="260"></a><br><sub>Mapa argumental</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-research"><img src="assets/research-genealogy-demo.jpg" alt="Vault de genealogía" width="260"></a><br><sub>Vault de genealogía</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-databases-demo.jpg" alt="Vault de bases de datos" width="260"></a><br><sub>Vault de bases de datos</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-study-demo.jpg" alt="Vault de estudio" width="260"></a><br><sub>Vault de estudio</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus"><img src="assets/research-teaching-demo.jpg" alt="Vault de docencia" width="260"></a><br><sub>Vault de docencia</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-research"><img src="assets/research-databases-demo.jpg" alt="Vault de bases de datos" width="260"></a><br><sub>Vault de bases de datos</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-research"><img src="assets/research-study-demo.jpg" alt="Vault de estudio" width="260"></a><br><sub>Vault de estudio</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/jorgepb96/nodus-research"><img src="assets/research-teaching-demo.jpg" alt="Vault de docencia" width="260"></a><br><sub>Vault de docencia</sub></td>
   </tr>
 </table>
 
