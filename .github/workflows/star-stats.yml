@@ -1,0 +1,54 @@
+name: Star stats
+
+# Add up the stars of all my public repositories (forks excluded) every six
+# hours and write the README badges to the star-stats branch. main is never
+# written.
+on:
+  schedule:
+    - cron: "37 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write # The star-stats branch only.
+
+concurrency:
+  group: star-stats
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - name: Checkout or create the star-stats branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$url" star-stats >/dev/null; then
+            git clone --depth 1 --branch star-stats "$url" stats
+          else
+            mkdir stats && cd stats && git init -q -b star-stats && git remote add origin "$url"
+          fi
+      - name: Count the stars
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/write-star-badges.mjs "$GITHUB_REPOSITORY_OWNER" stats/badges
+      - name: Commit the badges to star-stats
+        working-directory: stats
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add badges
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -q -m "Star count $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q origin star-stats
